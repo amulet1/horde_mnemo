@@ -1,5 +1,8 @@
 {
-    "name": "horde/mnemo",
+    "name": "horde6/mnemo",
+    "replace": {
+        "horde/mnemo": "^5 || dev-FRAMEWORK_6_0"
+    },
     "description": "Notes application",
     "type": "horde-application",
     "homepage": "https://www.horde.org/apps/mnemo",
